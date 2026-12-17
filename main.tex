@@ -4,8 +4,8 @@
 \documentclass[openany,11pt,papersize,dvipdfm,uplatex]{jsbook}
 
 % 報告書提出用スタイルファイル
-\usepackage[middle]{funpro-2026}%中間報告書
-%\usepackage[final]{funpro-2026}%最終報告書
+%\usepackage[middle]{funpro-2026}%中間報告書
+\usepackage[final]{funpro-2026}%最終報告書
 
 \usepackage{multi-leader}
 
@@ -33,13 +33,13 @@
 \jProjectName{ミライケータイプロジェクト}
 
 % [簡易版のプロジェクト名]{正式なプロジェクト名}
-% 欧文のプロジェクト名が極端に長い（2行を超える）場合は、短い記述を
-% 任意引数として渡す。
+% 欧文のプロジェクト名が極端に長い（2行を超える）場合は短い記述を
+% 任意引数として渡す
 %\eProjectName[Making Delicious curry]{How to make delicious curry of Hakodate}
 \eProjectName{Future Mobile Phone Project}
 
 % <プロジェクト番号>
-\ProjectNumber{25}
+\ProjectNumber{01}
 
 % グループ名
 \jGroupName{ハコニワ，SHABET，PAT}
@@ -65,12 +65,12 @@
 \makeatother
 
 % プロジェクトリーダ      注意：学籍番号不用
-\ProjectLeaderA{坂本~晴紀}{Haruki~Sakamoto}
+\ProjectLeaderA{坂本~晴紀}{SAKAMOTO~Haruki}
 
 % グループリーダ（各サービスリーダー）
-\GroupLeaderA{永井~翔哉}{Shoya~Nagai}
-\GroupLeaderB{永田~來煉}{Kuren~Nagata}
-\GroupLeaderC{石川~大雅}{Taiga~Ishikawa}
+\GroupLeaderA{永井~翔哉}{NAGAI~Shoya}
+\GroupLeaderB{永田~來煉}{NAGATA~Kuren}
+\GroupLeaderC{石川~大雅}{ISIKAWA~Taiga}
 
 % メンバー数
 \SumOfMembers{35}
@@ -103,21 +103,21 @@
 \GroupMember{26}{福原~陸翔}{FUKUHARA~Rikuto}
 \GroupMember{27}{本間~千智}{HONMA~Chisato}
 \GroupMember{28}{森川~智貴}{MORIKAWA~Tomoki}
-\GroupMember{29}{アウン~ミャッ~トウ}{Aung~Myat~Thu}
+\GroupMember{29}{アウン~ミャッ~トウ}{AUNG~Myat~Thu}
 \GroupMember{30}{梶原~颯太}{KAJIHARA~Sota}
 \GroupMember{31}{桒原~征也}{KUWABARA~Seiya}
 \GroupMember{32}{瀬戸~達也}{SETO~Tatsuya}
 \GroupMember{33}{中里~太誠}{NAKASATO~Taisei}
 \GroupMember{34}{三井~杏実}{MITSUI~Ami}
-\GroupMember{35}{リン~カン~アウン}{Lin~Khant~Aung}
+\GroupMember{35}{リン~カン~アウン}{LIN~Khant~Aung}
 
 % 指導教員
 \jadvisor{石田繁巳,稲村浩,姜暁鴻,白石陽,新美礼彦,稲葉達也,清原良三,鷹野孝典,金井敦,大場みち子,中村嘉隆}
-\eadvisor{Shigemi~Ishida,Hiroshi~Inamura,Xiaohong~Jiang,Yoh~Shiraishi,Ayahiko~Niimi,Tatsuya~Inaba,Ryozo~Kiyohara,Kosuke~Takano,Atsushi~Kanai,Michiko~Oba,Yoshitaka~Nakamura}
+\eadvisor{ISHIDA~Shigemi,INAMURA~Hiroshi,JIANG~Xiaohong,SHIRAISHI~Yoh,NIIMI~Ayahiko,INABA~Tatsuya,KIYOHARA~Ryozo,TAKANO~Kosuke,KANAI~Atsushi,OBA~Michiko,NAKAMURA~Yoshitaka}
 
 % 論文提出日
-\jdate{2026年12月7日}
-\edate{Decenber 7, 2026}
+\jdate{2026年12月25日}
+\edate{December 25, 2026}
 
 \begin{document}
 \maketitle
@@ -128,12 +128,24 @@
 
 %% 和文概要
 \begin{jabstract}
-本プロジェクトでは，スマートフォンやスマートウォッチといったモバイル端末を開発基盤とし，本プロジェクトで独自に定義した「ミライ性」に基づくサービスの提案・開発を目指している．ミライ性とは，将来の社会やユーザーが抱える課題の解決につながる，これまでにない新たな価値を創出する性質のことであり，「解放」，「ボーダーレス」，「創造」という 3 つの観点から捉えている．現代において，モバイル端末は単なる通信手段にとどまらず，生成 AI やウェアラブルデバイスと連携しながら，生活を支える存在へと変化している．本プロジェクトの目的は，多様な視点を持つ仲間と協働しながら，ミライ性あるプロダクトを生み出すとともに，実践的な課題解決能力を習得することである．今年度のサービス企画では，ユーザー視点で課題と解決策を考案することを重視した．プロジェクトメンバー全員で将来想定されるペルソナと，その課題を洗い出し，各大学 2 つずつアイデアを提案した．事前のアイデア共有会と協議を経て 6 案に絞り込んだうえで合宿に持ち寄り，議論を通じてブラッシュアップを重ねた後，投票形式で 3 つのサービスに絞った．その結果，思い出の品を 3D データとして保存・継承する「ハコニワ」，ゲームを通じて自己開示を促し人間関係を深める「SHABET」，グループ旅行の幹事によるメンバーからの回答収集を支援する「PAT」の 3 つのサービスを開発することが決まった．これらは公立はこだて未来大学，神奈川工科大学，法政大学，京都橘大学の 4 大学で，協力企業， OB / OG，教員のサポートを受けながら開発する．本プロジェクトでは，開発技術のみならず，チームでの協働力や発想の磨き方といった，実社会で求められる複合的な力を獲得することも重要視している．
+本プロジェクトでは，スマートフォンやスマートウォッチといったモバイル端末を開発基盤とし，独自に定義した「ミライ性」に基づくサービスの企画・開発に取り組んだ.ミライ性とは，将来の社会やユーザーが抱える課題の解決につながる，これまでにない新たな価値を創出する性質のことであり，「解放」，「ボーダーレス」，「創造」という 3 つを定めた.現代において，モバイル端末は単なる通信手段にとどまらず，生成 AI やウェアラブルデバイスと連携しながら，生活を支える存在へと変化している.本プロジェクトの目的は，多様な視点を持つ仲間と協働しながら，ミライ性あるプロダクトを生み出すとともに，実践的な課題解決能力を習得することである.
+
+本プロジェクトでは，公立はこだて未来大学，神奈川工科大学，法政大学，京都橘大学の 4 大学の学生 35 名が，協力企業，OB / OG，教員の支援を受けながら活動した.前期では，ユーザー視点で課題と解決策を考案し，各大学が提案したサービス案をアイデア共有会や合同合宿での議論を通じて 3 案に絞り込んだ.その結果，子どもの作品や思い出の品を 3 次元デジタル空間に保存し，当時の情報とともに振り返ることができる「ハコニワ」，ゲームを通じて自己開示を促し人間関係を深める「SHABET」，スワイプ回答と自動集計によって，全員の希望を踏まえたグループ旅行の宿泊施設選びを支援する「PAT」の 3 つのサービスを開発することが決まった.
+
+後期では，大学混合のサービスチームで開発を進めるとともに，アカデミックリンクや第 2 回合同合宿などを通じて得られた意見を基に，各サービスの提供価値や仕様を見直した.その結果，12 月 2 日時点で 3 つのサービスすべてが動作する試作の実装に至った.また，活動の振り返りを通じて，開発体制やコミュニケーションに関する課題を整理し，改善策の検討および実施を行った.
+
+これらの活動を通して，多様な立場の関係者との協働や，サービスの企画・実装，外部からの意見に基づく改善を経験した.一方で，想定ユーザーに対するサービスの提供価値の検証や，協働に関する改善策の効果の検証は未だ十分に行えていない.本プロジェクトの活動から，ユーザーに提供する価値を明確にし，その妥当性を検証しながら開発を進めること，および多様なメンバーが率直に意見を交換できる環境を構築することの重要性を認識した.
 \end{jabstract}
 
 % 英文概要
 \begin{eabstract}
-This project aims to propose and develop services based on the project-defined concept of ``futurity,'' using mobile devices such as smartphones and smartwatches as its development platform. Futurity refers to the quality of creating unprecedented value that helps solve the challenges that society and users will face in the future, and we approach it from three perspectives: liberation, borderlessness, and creation. Today, mobile devices are no longer mere communication tools; by connecting with generative AI and wearable devices, they have become an essential part of daily life. The purpose of this project is to create products that embody futurity and to develop practical problem-solving skills through collaboration with peers who bring diverse perspectives. In this year's service planning, we placed particular emphasis on identifying challenges and devising solutions from the user's point of view. All project members worked together to envision future personas and identify the challenges they would face, and each university proposed two ideas. After narrowing them down to six ideas through a preliminary idea-sharing session and discussion, we brought them to a joint camp, refined them further through discussion, and selected three services by vote. As a result, we decided to develop three services: ``Hakoniwa,'' a service that preserves and passes down keepsakes as 3D data; ``SHABET,'' a game-based service that encourages self-disclosure to deepen relationships; and ``PAT,'' a service that helps trip organizers gather responses from group members. These services are being developed by students from the four universities—Future University Hakodate, Kanagawa Institute of Technology, Hosei University, and Kyoto Tachibana University—with support from partner companies, alumni, and faculty members. Through this project, we also place great importance on acquiring not only development skills but also the broader practical skills required in real-world projects, such as teamwork and the ability to refine ideas.
+In this project, we worked on the planning and development of services based on our own definition of ``futurity,'' using mobile devices such as smartphones and smartwatches as the development platform. We define futurity as the quality of creating unprecedented value that contributes to addressing the challenges that society and users will face in the future, and have established three perspectives: liberation, borderlessness, and creation. Today, mobile devices are evolving beyond mere communication tools into devices that support everyday life through integration with generative AI and wearable devices. The purpose of this project is to create products that embody futurity while collaborating with peers who bring diverse perspectives, and to develop practical problem-solving skills through this process.
+
+A total of 35 students from four universities---Future University Hakodate, Kanagawa Institute of Technology, Hosei University, and Kyoto Tachibana University---participated in this project with support from partner companies, alumni, and faculty members. During the first semester, we identified challenges and devised solutions from the user's perspective, narrowing down the service ideas proposed by each university to three through idea-sharing sessions and discussions at a joint camp. As a result, we decided to develop three services: ``Hakoniwa,'' a service that allows users to preserve children's creations and keepsakes in a three-dimensional digital space and revisit them together with information associated with those memories; ``SHABET,'' a service that encourages self-disclosure through games to deepen interpersonal relationships; and ``PAT,'' a service that supports the selection of accommodation for group trips by incorporating all group members' preferences through swipe-based responses and automatic aggregation.
+
+During the second semester, we developed the services in teams consisting of students from different universities and refined the value propositions and specifications of each service based on feedback obtained through activities such as Academic Link and the second joint camp. As a result, functional prototypes of all three services had been implemented by December 2. Through reflection on our activities, we also identified issues related to the development structure and communication, and formulated and implemented measures to address them.
+
+Through these activities, we gained experience in collaborating with stakeholders from diverse backgrounds, planning and implementing services, and making improvements based on external feedback. However, we have yet to sufficiently evaluate the value that the services provide to their intended users and the effectiveness of the measures taken to improve collaboration. Through this project, we recognized the importance of clearly defining the value provided to users, validating that value throughout the development process, and creating an environment in which team members with diverse perspectives can openly exchange opinions.
 \end{eabstract}
 
 \tableofcontents
@@ -150,14 +162,22 @@ This project aims to propose and develop services based on the project-defined c
 \include{chapter8}
 
 %========= 参考文献 ===========
-\begin{thebibliography}{9}
-\bibitem{ref1} 総務省，「令和７年通信利用動向調査の結果（概要）」，2026 年 5 月 29 日公表．https://www.soumu.go.jp/main\_content/001074768.pdf，（2026 年 7 月 14 日閲覧）．
-\bibitem{ref2} 株式会社NTTドコモ モバイル社会研究所，「生成AI利用率、過半数に。1年で急増」，2026 年 4 月 6 日公表．https://www.moba-ken.jp/project/lifestyle/20260406.html，（2026 年 7 月 14 日閲覧）．
-\bibitem{ref3} Apple，「iPhone、iPad、Macの中心にパワフルな生成モデルを据えるパーソナルインテリジェンスシステム、Apple Intelligenceが登場」，2024 年 6 月 10 日公表．
+\begin{thebibliography}{99}
+\bibitem{ref1} 総務省，「令和７年通信利用動向調査の結果（概要）」，2026 年 5 月 29 日公表.https://www.soumu.go.jp/main\_content/001074768.pdf，（2026 年 7 月 14 日閲覧）.
+\bibitem{ref2} 株式会社NTTドコモ モバイル社会研究所，「生成AI利用率，過半数に.1年で急増」，2026 年 4 月 6 日公表.https://www.moba-ken.jp/project/lifestyle/20260406.html，（2026 年 7 月 14 日閲覧）.
+\bibitem{ref3} Apple，「iPhone，iPad，Macの中心にパワフルな生成モデルを据えるパーソナルインテリジェンスシステム，Apple Intelligenceが登場」，2024 年 6 月 10 日公表.
 https://www.apple.com/jp/newsroom/2024/06/introducing-apple-intelligence-for-iphone-ipad-and-mac/，
-（2026 年 7 月 14 日閲覧）．
-\bibitem{ref4} Chen, Y., Zhang, X., and Akaishi, R.，“Exploring digital use, happiness, and loneliness in Japan with the experience sampling method”，npj Mental Health Research，Vol. 3，Article 63，2024．https://doi.org/10.1038/s44184-024-00108-4，（2026 年 7 月 16 日閲覧）．
-\bibitem{ref5} 真下優衣，伊藤宗親，「現実及びSNSにおける自己表出の比較と孤独感との関連―自己開示・自己呈示に着目して―」，『岐阜大学カリキュラム開発研究』，Vol. 40，No. 1，pp. 161–167，2024．https://gifu-u.repo.nii.ac.jp/record/2000653/files/sen\_024001019.pdf，（2026 年 7 月 16 日閲覧）．
+（2026 年 7 月 14 日閲覧）.
+\bibitem{ref4} Chen, Y., Zhang, X., and Akaishi, R.，“Exploring digital use, happiness, and loneliness in Japan with the experience sampling method”，npj Mental Health Research，Vol. 3，Article 63，2024.https://doi.org/10.1038/s44184-024-00108-4，（2026 年 7 月 16 日閲覧）.
+\bibitem{ref5} 真下優衣，伊藤宗親，「現実及びSNSにおける自己表出の比較と孤独感との関連―自己開示・自己呈示に着目して―」，『岐阜大学カリキュラム開発研究』，Vol. 40，No. 1，pp. 161–167，2024.https://gifu-u.repo.nii.ac.jp/record/2000653/files/sen\_024001019.pdf，（2026 年 7 月 16 日閲覧）.
+\bibitem{gvr-mobile} Grand View Research，“Mobile Gaming Market Size And Share Report, 2025-2030”.https://www.grandviewresearch.com/industry-analysis/mobile-games-market，（2026 年 12 月 13 日閲覧）.
+\bibitem{gvr-casino} Grand View Research，“Social Casino Market Report”.https://www.grandviewresearch.com/industry-analysis/social-casino-market-report，（2026 年 12 月 13 日閲覧）.
+\bibitem{guardian-bereal} Gerrard, Y.，“BeReal is now in freefall. Why are new social media apps doomed to fail?”，The Guardian，2023 年 5 月 4 日.https://www.theguardian.com/commentisfree/2023/may/04/bereal-instagram-social-media-apps-fail，（2026 年 12 月 14 日閲覧）.
+\bibitem{sensortower-bereal} Sensor Tower，「『BeReal』の日本MAUが1年で10倍以上に」，2024 年 5 月.https://sensortower.com/ja/blog/bereal-mau-increased-in-japan，（2026 年 12 月 13 日閲覧）.
+\bibitem{techcrunch-poparazzi} TechCrunch，“Once-hot photo-sharing app Poparazzi is shutting down”，2023 年 5 月 1 日.https://techcrunch.com/2023/05/01/once-hot-photo-sharing-social-app-poparazzi-is-shutting-down，（2026 年 12 月 13 日閲覧）.
+\bibitem{dokopa} Qdan Inc.，「どこでもパーティーゲーム「どこパ」」，App Store.https://apps.apple.com/jp/app/id1529747588，（2026 年 12 月 13 日閲覧）.
+\bibitem{peing} ITmedia，「「1人で6時間で作った」Twitterで匿名質問「Peing」人気」，2017 年 12 月.https://www.itmedia.co.jp/news/spv/1712/11/news089.html，（2026 年 12 月 13 日閲覧）.
+\bibitem{marshmallow} GIGAZINE，「匿名質問サービス「マシュマロ」を使ってみた」，2018 年 2 月.https://gigazine.net/news/20180208-marshmallow-qa，（2026 年 12 月 13 日閲覧）.
 \end{thebibliography}
 
 %========= 付録 ===========
